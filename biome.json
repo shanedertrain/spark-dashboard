@@ -1,0 +1,14 @@
+{
+  "$schema": "https://biomejs.dev/schemas/1.9.4/schema.json",
+  "organizeImports": { "enabled": false },
+  "formatter": { "enabled": false },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": false,
+      "correctness": { "recommended": true, "useExhaustiveDependencies": "off" },
+      "suspicious": { "recommended": true, "noArrayIndexKey": "off", "noExplicitAny": "off" }
+    }
+  },
+  "files": { "ignore": ["dist/**", "node_modules/**"] }
+}

@@ -1,0 +1,5 @@
+# Dependencies
+node_modules/
+
+# Build output is committed (served by FastAPI StaticFiles in parent repo)
+# dist/ is intentionally NOT ignored
